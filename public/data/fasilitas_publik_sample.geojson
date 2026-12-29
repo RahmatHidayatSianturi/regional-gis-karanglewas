@@ -1,0 +1,5622 @@
+{
+  "type": "FeatureCollection",
+  "name": "fasilitas_publik_sample",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-001",
+      "properties": {
+        "feature_id": "FAS-QGIS-001",
+        "layer_id": "fasilitas-pemerintahan",
+        "nama": "Kantor Kepala Desa Pangebatan",
+        "category": "Pemerintahan",
+        "subcategory": "Kantor Desa/Kelurahan",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Kantor pemerintahan dan pelayanan warga Desa Pangebatan (data QGIS terverifikasi).",
+        "jam_operasional": "Senin–Jumat, 08.00–15.30 WIB",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.43612,
+        "centroid_lng": 109.209084,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Kantor Kepala Desa Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.209084,
+          -7.43612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-002",
+      "properties": {
+        "feature_id": "FAS-QGIS-002",
+        "layer_id": "fasilitas-kesehatan",
+        "nama": "Apotek Pangebatan",
+        "category": "Kesehatan",
+        "subcategory": "Apotek",
+        "alamat": "RW 1, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas kesehatan hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.4309,
+        "centroid_lng": 109.201229,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Apotek Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.201229,
+          -7.4309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-003",
+      "properties": {
+        "feature_id": "FAS-QGIS-003",
+        "layer_id": "fasilitas-kesehatan",
+        "nama": "Apotek Manjur Farma",
+        "category": "Kesehatan",
+        "subcategory": "Apotek",
+        "alamat": "RW 5, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas kesehatan hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436047,
+        "centroid_lng": 109.206113,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Apotek Manjur Farma (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.206113,
+          -7.436047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-004",
+      "properties": {
+        "feature_id": "FAS-QGIS-004",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "LPQ - Asysyafa'at",
+        "category": "Pendidikan",
+        "subcategory": "LPQ / TPQ",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas pendidikan formal/non-formal hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436327,
+        "centroid_lng": 109.202576,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "LPQ - Asysyafa'at (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.202576,
+          -7.436327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-005",
+      "properties": {
+        "feature_id": "FAS-QGIS-005",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "MI Ma'arif NU 01 Pangebatan",
+        "category": "Pendidikan",
+        "subcategory": "MI",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas pendidikan formal/non-formal hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.434479,
+        "centroid_lng": 109.204479,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "MI Ma'arif NU 01 Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204479,
+          -7.434479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-006",
+      "properties": {
+        "feature_id": "FAS-QGIS-006",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "SD Negeri Pangebatan",
+        "category": "Pendidikan",
+        "subcategory": "SD",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas pendidikan formal/non-formal hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435891,
+        "centroid_lng": 109.208002,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "SD Negeri Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.208002,
+          -7.435891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-007",
+      "properties": {
+        "feature_id": "FAS-QGIS-007",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "SMP Negeri 2 Karanglewas",
+        "category": "Pendidikan",
+        "subcategory": "SMP",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas pendidikan formal/non-formal hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437363,
+        "centroid_lng": 109.208701,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "SMP Negeri 2 Karanglewas (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.208701,
+          -7.437363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-008",
+      "properties": {
+        "feature_id": "FAS-QGIS-008",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "TK Pertiwi 02 Pangebatan",
+        "category": "Pendidikan",
+        "subcategory": "PAUD / TK",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas pendidikan formal/non-formal hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435921,
+        "centroid_lng": 109.206632,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "TK Pertiwi 02 Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.206632,
+          -7.435921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-009",
+      "properties": {
+        "feature_id": "FAS-QGIS-009",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "TPQ Syafa'atul Qur'an",
+        "category": "Pendidikan",
+        "subcategory": "LPQ / TPQ",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas pendidikan formal/non-formal hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431845,
+        "centroid_lng": 109.200691,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "TPQ Syafa'atul Qur'an (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.200691,
+          -7.431845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-010",
+      "properties": {
+        "feature_id": "FAS-QGIS-010",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "Yayasan Pondok Pesantren Tarbiyatul",
+        "category": "Pendidikan",
+        "subcategory": "SD",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas pendidikan formal/non-formal hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.441826,
+        "centroid_lng": 109.21192,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Yayasan Pondok Pesantren Tarbiyatul (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.21192,
+          -7.441826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-011",
+      "properties": {
+        "feature_id": "FAS-QGIS-011",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "Ghaniy's Education Center",
+        "category": "Pendidikan",
+        "subcategory": "SD",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas pendidikan formal/non-formal hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.4371,
+        "centroid_lng": 109.212715,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Ghaniy's Education Center (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212715,
+          -7.4371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-012",
+      "properties": {
+        "feature_id": "FAS-QGIS-012",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "Rumah Belajar Mushaira",
+        "category": "Pendidikan",
+        "subcategory": "SD",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas pendidikan formal/non-formal hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.430852,
+        "centroid_lng": 109.202713,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Rumah Belajar Mushaira (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.202713,
+          -7.430852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-013",
+      "properties": {
+        "feature_id": "FAS-QGIS-013",
+        "layer_id": "fasilitas-ruang-publik",
+        "nama": "Lapangan Desa Pangebatan",
+        "category": "Ruang Publik",
+        "subcategory": "Lapangan Sepak Bola",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas ruang publik, olahraga, dan wisata hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436334,
+        "centroid_lng": 109.208893,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Lapangan Desa Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.208893,
+          -7.436334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-014",
+      "properties": {
+        "feature_id": "FAS-QGIS-014",
+        "layer_id": "fasilitas-ruang-publik",
+        "nama": "Duro Lavoro Volleyball Academy",
+        "category": "Ruang Publik",
+        "subcategory": "Lapangan Bola Volly",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas ruang publik, olahraga, dan wisata hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435434,
+        "centroid_lng": 109.209167,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Duro Lavoro Volleyball Academy (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.209167,
+          -7.435434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-015",
+      "properties": {
+        "feature_id": "FAS-QGIS-015",
+        "layer_id": "fasilitas-ruang-publik",
+        "nama": "Wisata Bukit Albong",
+        "category": "Ruang Publik",
+        "subcategory": "Bukit",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Fasilitas ruang publik, olahraga, dan wisata hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.434891,
+        "centroid_lng": 109.207343,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Wisata Bukit Albong (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.207343,
+          -7.434891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-016",
+      "properties": {
+        "feature_id": "FAS-QGIS-016",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid Al-Falah",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437112,
+        "centroid_lng": 109.206674,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid Al-Falah (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.206674,
+          -7.437112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-017",
+      "properties": {
+        "feature_id": "FAS-QGIS-017",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid Musala An Nur",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437354,
+        "centroid_lng": 109.205254,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid Musala An Nur (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.205254,
+          -7.437354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-018",
+      "properties": {
+        "feature_id": "FAS-QGIS-018",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid Ukhuwah Islamiyah",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436508,
+        "centroid_lng": 109.200938,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid Ukhuwah Islamiyah (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.200938,
+          -7.436508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-019",
+      "properties": {
+        "feature_id": "FAS-QGIS-019",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Mushola Al Ikhlas",
+        "category": "Ibadah",
+        "subcategory": "Mushola",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.439173,
+        "centroid_lng": 109.205558,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mushola Al Ikhlas (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.205558,
+          -7.439173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-020",
+      "properties": {
+        "feature_id": "FAS-QGIS-020",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Mushola Bitussalam",
+        "category": "Ibadah",
+        "subcategory": "Mushola",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.439015,
+        "centroid_lng": 109.204189,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mushola Bitussalam (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204189,
+          -7.439015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-021",
+      "properties": {
+        "feature_id": "FAS-QGIS-021",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid Jami Baitunnajah Pangebatan",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436377,
+        "centroid_lng": 109.210766,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid Jami Baitunnajah Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.210766,
+          -7.436377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-022",
+      "properties": {
+        "feature_id": "FAS-QGIS-022",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "RUMAH QUR'AN SOLUSI",
+        "category": "Ibadah",
+        "subcategory": "Tempat Ibadah",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.433663,
+        "centroid_lng": 109.202387,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "RUMAH QUR'AN SOLUSI (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.202387,
+          -7.433663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-023",
+      "properties": {
+        "feature_id": "FAS-QGIS-023",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Mushola Sunan Kalijaga Pangebatan",
+        "category": "Ibadah",
+        "subcategory": "Mushola",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431949,
+        "centroid_lng": 109.199833,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mushola Sunan Kalijaga Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199833,
+          -7.431949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-024",
+      "properties": {
+        "feature_id": "FAS-QGIS-024",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Pengajian TPQ asy syafa'at nur huda",
+        "category": "Ibadah",
+        "subcategory": "Tempat Ibadah",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436312,
+        "centroid_lng": 109.202322,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Pengajian TPQ asy syafa'at nur huda (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.202322,
+          -7.436312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-025",
+      "properties": {
+        "feature_id": "FAS-QGIS-025",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid Al-Hasan",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431243,
+        "centroid_lng": 109.201617,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid Al-Hasan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.201617,
+          -7.431243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-026",
+      "properties": {
+        "feature_id": "FAS-QGIS-026",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Mushola Bani Yusuf",
+        "category": "Ibadah",
+        "subcategory": "Mushola",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431744,
+        "centroid_lng": 109.202596,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mushola Bani Yusuf (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.202596,
+          -7.431744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-027",
+      "properties": {
+        "feature_id": "FAS-QGIS-027",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Mushola asya faat",
+        "category": "Ibadah",
+        "subcategory": "Mushola",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431017,
+        "centroid_lng": 109.20356,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mushola asya faat (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.20356,
+          -7.431017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-028",
+      "properties": {
+        "feature_id": "FAS-QGIS-028",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Mushola Al Falah",
+        "category": "Ibadah",
+        "subcategory": "Mushola",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.434604,
+        "centroid_lng": 109.201866,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mushola Al Falah (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.201866,
+          -7.434604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-029",
+      "properties": {
+        "feature_id": "FAS-QGIS-029",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Mushola Baiturrozaq",
+        "category": "Ibadah",
+        "subcategory": "Mushola",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.434891,
+        "centroid_lng": 109.202988,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mushola Baiturrozaq (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.202988,
+          -7.434891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-030",
+      "properties": {
+        "feature_id": "FAS-QGIS-030",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid At Taqwa",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.434912,
+        "centroid_lng": 109.204941,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid At Taqwa (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204941,
+          -7.434912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-031",
+      "properties": {
+        "feature_id": "FAS-QGIS-031",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid Jami Baitunnajah Baru Pangebatan",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437286,
+        "centroid_lng": 109.210189,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid Jami Baitunnajah Baru Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.210189,
+          -7.437286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-032",
+      "properties": {
+        "feature_id": "FAS-QGIS-032",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "TPQ ADZ-DZIKRO Pangebatan",
+        "category": "Ibadah",
+        "subcategory": "Tempat Ibadah",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437412,
+        "centroid_lng": 109.21022,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "TPQ ADZ-DZIKRO Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.21022,
+          -7.437412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-033",
+      "properties": {
+        "feature_id": "FAS-QGIS-033",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid Jami Al Furqon",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.44257,
+        "centroid_lng": 109.211456,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid Jami Al Furqon (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211456,
+          -7.44257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-034",
+      "properties": {
+        "feature_id": "FAS-QGIS-034",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid Al Jamiyyah",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Jomblang Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.443954,
+        "centroid_lng": 109.212111,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid Al Jamiyyah (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212111,
+          -7.443954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-035",
+      "properties": {
+        "feature_id": "FAS-QGIS-035",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Mushola Bani Dakhlan",
+        "category": "Ibadah",
+        "subcategory": "Mushola",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.440465,
+        "centroid_lng": 109.211563,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mushola Bani Dakhlan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211563,
+          -7.440465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-036",
+      "properties": {
+        "feature_id": "FAS-QGIS-036",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Mushola As Sunah",
+        "category": "Ibadah",
+        "subcategory": "Mushola",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.43807,
+        "centroid_lng": 109.212886,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mushola As Sunah (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212886,
+          -7.43807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-037",
+      "properties": {
+        "feature_id": "FAS-QGIS-037",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid Al Hidayah",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437874,
+        "centroid_lng": 109.21129,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid Al Hidayah (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.21129,
+          -7.437874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-038",
+      "properties": {
+        "feature_id": "FAS-QGIS-038",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid AL Ikhlas",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436674,
+        "centroid_lng": 109.212467,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid AL Ikhlas (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212467,
+          -7.436674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-039",
+      "properties": {
+        "feature_id": "FAS-QGIS-039",
+        "layer_id": "fasilitas-ibadah",
+        "nama": "Masjid Tarbiyatul Muslim",
+        "category": "Ibadah",
+        "subcategory": "Masjid",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Sarana tempat ibadah hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.43692,
+        "centroid_lng": 109.214564,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Masjid Tarbiyatul Muslim (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.214564,
+          -7.43692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-040",
+      "properties": {
+        "feature_id": "FAS-QGIS-040",
+        "layer_id": "fasilitas-pemakaman",
+        "nama": "Makam Kyai Sore",
+        "category": "Pemakaman",
+        "subcategory": "Pemakaman Umum",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Area pemakaman warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435615,
+        "centroid_lng": 109.21182,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Makam Kyai Sore (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.21182,
+          -7.435615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-041",
+      "properties": {
+        "feature_id": "FAS-QGIS-041",
+        "layer_id": "fasilitas-pemakaman",
+        "nama": "Makam Kyai Bekel",
+        "category": "Pemakaman",
+        "subcategory": "Pemakaman Umum",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Area pemakaman warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.439836,
+        "centroid_lng": 109.21212,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Makam Kyai Bekel (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.21212,
+          -7.439836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-042",
+      "properties": {
+        "feature_id": "FAS-QGIS-042",
+        "layer_id": "fasilitas-pemakaman",
+        "nama": "Pemakaman Jomblang",
+        "category": "Pemakaman",
+        "subcategory": "Pemakaman Umum",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Area pemakaman warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.439504,
+        "centroid_lng": 109.212083,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Pemakaman Jomblang (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212083,
+          -7.439504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-043",
+      "properties": {
+        "feature_id": "FAS-QGIS-043",
+        "layer_id": "fasilitas-pemakaman",
+        "nama": "Makam Dusun 2 Pangebatan",
+        "category": "Pemakaman",
+        "subcategory": "Pemakaman Umum",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Area pemakaman warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.434268,
+        "centroid_lng": 109.199709,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Makam Dusun 2 Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199709,
+          -7.434268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-044",
+      "properties": {
+        "feature_id": "FAS-QGIS-044",
+        "layer_id": "fasilitas-pemakaman",
+        "nama": "Makam Desa Pangebatan",
+        "category": "Pemakaman",
+        "subcategory": "Pemakaman Umum",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Area pemakaman warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435469,
+        "centroid_lng": 109.212801,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Makam Desa Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212801,
+          -7.435469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-045",
+      "properties": {
+        "feature_id": "FAS-QGIS-045",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Keripik Kedelai HASNA 01",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 1, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431,
+        "centroid_lng": 109.199325,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Keripik Kedelai HASNA 01 (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199325,
+          -7.431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-046",
+      "properties": {
+        "feature_id": "FAS-QGIS-046",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Madame Mbois Brownies Tempe",
+        "category": "Kuliner",
+        "subcategory": "Drink",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.432927,
+        "centroid_lng": 109.200517,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Madame Mbois Brownies Tempe (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.200517,
+          -7.432927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-047",
+      "properties": {
+        "feature_id": "FAS-QGIS-047",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Matt Food",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 1, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.43358,
+        "centroid_lng": 109.199322,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Matt Food (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199322,
+          -7.43358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-048",
+      "properties": {
+        "feature_id": "FAS-QGIS-048",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Warung Bu Ida",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 1, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.433781,
+        "centroid_lng": 109.199273,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Warung Bu Ida (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199273,
+          -7.433781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-049",
+      "properties": {
+        "feature_id": "FAS-QGIS-049",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Kopi Gowes Official",
+        "category": "Kuliner",
+        "subcategory": "Drink",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.432649,
+        "centroid_lng": 109.203523,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Kopi Gowes Official (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203523,
+          -7.432649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-050",
+      "properties": {
+        "feature_id": "FAS-QGIS-050",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Kedai Mas Ugho",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435667,
+        "centroid_lng": 109.205001,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Kedai Mas Ugho (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.205001,
+          -7.435667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-051",
+      "properties": {
+        "feature_id": "FAS-QGIS-051",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Ayam Bakar/Goreng Sambel Kencur",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 5, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436266,
+        "centroid_lng": 109.205813,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Ayam Bakar/Goreng Sambel Kencur (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.205813,
+          -7.436266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-052",
+      "properties": {
+        "feature_id": "FAS-QGIS-052",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "KEDAI SI'OYIN",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 3, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436604,
+        "centroid_lng": 109.20525,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "KEDAI SI'OYIN (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.20525,
+          -7.436604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-053",
+      "properties": {
+        "feature_id": "FAS-QGIS-053",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Warung Gapura",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 3, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.440836,
+        "centroid_lng": 109.205921,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Warung Gapura (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.205921,
+          -7.440836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-054",
+      "properties": {
+        "feature_id": "FAS-QGIS-054",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Dapoer Mery",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.44447,
+        "centroid_lng": 109.212371,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Dapoer Mery (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212371,
+          -7.44447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-055",
+      "properties": {
+        "feature_id": "FAS-QGIS-055",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Warung Pojok ADENA",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.4433,
+        "centroid_lng": 109.213135,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Warung Pojok ADENA (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.213135,
+          -7.4433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-056",
+      "properties": {
+        "feature_id": "FAS-QGIS-056",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Mildy Shop",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.443374,
+        "centroid_lng": 109.212738,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mildy Shop (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212738,
+          -7.443374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-057",
+      "properties": {
+        "feature_id": "FAS-QGIS-057",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Ken Kebab",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.441548,
+        "centroid_lng": 109.211865,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Ken Kebab (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211865,
+          -7.441548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-058",
+      "properties": {
+        "feature_id": "FAS-QGIS-058",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Warung Bu Tati",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.441448,
+        "centroid_lng": 109.211466,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Warung Bu Tati (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211466,
+          -7.441448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-059",
+      "properties": {
+        "feature_id": "FAS-QGIS-059",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Warung Bu Tarmini",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.440698,
+        "centroid_lng": 109.211246,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Warung Bu Tarmini (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211246,
+          -7.440698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-060",
+      "properties": {
+        "feature_id": "FAS-QGIS-060",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "W.K.P JOMBLANG",
+        "category": "Kuliner",
+        "subcategory": "Drink",
+        "alamat": "RW 08, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.444233,
+        "centroid_lng": 109.212673,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "W.K.P JOMBLANG (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212673,
+          -7.444233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-061",
+      "properties": {
+        "feature_id": "FAS-QGIS-061",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Oemah Sawung",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 05, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437579,
+        "centroid_lng": 109.207035,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Oemah Sawung (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.207035,
+          -7.437579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-062",
+      "properties": {
+        "feature_id": "FAS-QGIS-062",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "D'Santo Catering",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431234,
+        "centroid_lng": 109.199617,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "D'Santo Catering (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199617,
+          -7.431234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-063",
+      "properties": {
+        "feature_id": "FAS-QGIS-063",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Penthol Gila Purwokerto",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.432666,
+        "centroid_lng": 109.203327,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Penthol Gila Purwokerto (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203327,
+          -7.432666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-064",
+      "properties": {
+        "feature_id": "FAS-QGIS-064",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Ayyun Cakery",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436153,
+        "centroid_lng": 109.203848,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Ayyun Cakery (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203848,
+          -7.436153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-065",
+      "properties": {
+        "feature_id": "FAS-QGIS-065",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Warung Seblak KDR",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.434014,
+        "centroid_lng": 109.204095,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Warung Seblak KDR (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204095,
+          -7.434014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-066",
+      "properties": {
+        "feature_id": "FAS-QGIS-066",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Es Kelapa Muda Wibu Pangebatan",
+        "category": "Kuliner",
+        "subcategory": "Drink",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.434176,
+        "centroid_lng": 109.204152,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Es Kelapa Muda Wibu Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204152,
+          -7.434176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-067",
+      "properties": {
+        "feature_id": "FAS-QGIS-067",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Dapur Chicken",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.433958,
+        "centroid_lng": 109.204681,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Dapur Chicken (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204681,
+          -7.433958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-068",
+      "properties": {
+        "feature_id": "FAS-QGIS-068",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Semanis Bake House",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431966,
+        "centroid_lng": 109.203717,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Semanis Bake House (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203717,
+          -7.431966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-069",
+      "properties": {
+        "feature_id": "FAS-QGIS-069",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Cireng Mba Rahma",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431512,
+        "centroid_lng": 109.204289,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Cireng Mba Rahma (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204289,
+          -7.431512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-070",
+      "properties": {
+        "feature_id": "FAS-QGIS-070",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "YU KA SNACK & CATERING",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435981,
+        "centroid_lng": 109.203244,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "YU KA SNACK & CATERING (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203244,
+          -7.435981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-071",
+      "properties": {
+        "feature_id": "FAS-QGIS-071",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Sha seaFood Online Pwt",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435634,
+        "centroid_lng": 109.210469,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Sha seaFood Online Pwt (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.210469,
+          -7.435634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-072",
+      "properties": {
+        "feature_id": "FAS-QGIS-072",
+        "layer_id": "fasilitas-kuliner",
+        "nama": "Tempe Mendoan Pak Rikun",
+        "category": "Kuliner",
+        "subcategory": "Food",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Lokasi UMKM kuliner hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436609,
+        "centroid_lng": 109.212018,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Tempe Mendoan Pak Rikun (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212018,
+          -7.436609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-073",
+      "properties": {
+        "feature_id": "FAS-QGIS-073",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "SRC Sarif Pangebatan",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Belanja",
+        "alamat": "RW 5, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435955,
+        "centroid_lng": 109.205775,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "SRC Sarif Pangebatan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.205775,
+          -7.435955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-074",
+      "properties": {
+        "feature_id": "FAS-QGIS-074",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "AAN BARBERSHOP & CAFE",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "RW 5, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436123,
+        "centroid_lng": 109.207973,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "AAN BARBERSHOP & CAFE (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.207973,
+          -7.436123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-075",
+      "properties": {
+        "feature_id": "FAS-QGIS-075",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Azril Photo Copy",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa Percetakan",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.433635,
+        "centroid_lng": 109.203886,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Azril Photo Copy (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203886,
+          -7.433635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-076",
+      "properties": {
+        "feature_id": "FAS-QGIS-076",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Lelina's boutique",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Pakaian",
+        "alamat": "RW 5, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437706,
+        "centroid_lng": 109.207326,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Lelina's boutique (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.207326,
+          -7.437706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-077",
+      "properties": {
+        "feature_id": "FAS-QGIS-077",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Shanum Aquatic",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Ikan",
+        "alamat": "RW 5, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437995,
+        "centroid_lng": 109.207074,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Shanum Aquatic (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.207074,
+          -7.437995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-078",
+      "properties": {
+        "feature_id": "FAS-QGIS-078",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "HD Farm",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Pakan Hewan",
+        "alamat": "RW 5, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.438311,
+        "centroid_lng": 109.206101,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "HD Farm (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.206101,
+          -7.438311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-079",
+      "properties": {
+        "feature_id": "FAS-QGIS-079",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "RDS Bird Farm",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 3, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.438806,
+        "centroid_lng": 109.205324,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "RDS Bird Farm (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.205324,
+          -7.438806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-080",
+      "properties": {
+        "feature_id": "FAS-QGIS-080",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Inaya Jamur",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 3, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.438792,
+        "centroid_lng": 109.204088,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Inaya Jamur (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204088,
+          -7.438792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-081",
+      "properties": {
+        "feature_id": "FAS-QGIS-081",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Juwan GOLD Brayan",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 5, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.438638,
+        "centroid_lng": 109.203644,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Juwan GOLD Brayan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203644,
+          -7.438638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-082",
+      "properties": {
+        "feature_id": "FAS-QGIS-082",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Bakoel Jati Belanda Purwokerto",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Bangunan",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437128,
+        "centroid_lng": 109.209698,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Bakoel Jati Belanda Purwokerto (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.209698,
+          -7.437128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-083",
+      "properties": {
+        "feature_id": "FAS-QGIS-083",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Perkayuan & Material",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Bangunan",
+        "alamat": "RW 5, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.43637,
+        "centroid_lng": 109.207336,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Perkayuan & Material (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.207336,
+          -7.43637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-084",
+      "properties": {
+        "feature_id": "FAS-QGIS-084",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "TB \"SidoMaju\"",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Bangunan",
+        "alamat": "RW 3, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436315,
+        "centroid_lng": 109.205112,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "TB \"SidoMaju\" (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.205112,
+          -7.436315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-085",
+      "properties": {
+        "feature_id": "FAS-QGIS-085",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "DENZI PART",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437572,
+        "centroid_lng": 109.210457,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "DENZI PART (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.210457,
+          -7.437572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-086",
+      "properties": {
+        "feature_id": "FAS-QGIS-086",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Rumah Alyaa",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437392,
+        "centroid_lng": 109.211046,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Rumah Alyaa (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211046,
+          -7.437392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-087",
+      "properties": {
+        "feature_id": "FAS-QGIS-087",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Bakso Ummu Gendhis",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437594,
+        "centroid_lng": 109.211102,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Bakso Ummu Gendhis (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211102,
+          -7.437594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-088",
+      "properties": {
+        "feature_id": "FAS-QGIS-088",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Warung Ibu Latipah",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436933,
+        "centroid_lng": 109.211281,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Warung Ibu Latipah (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211281,
+          -7.436933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-089",
+      "properties": {
+        "feature_id": "FAS-QGIS-089",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Jual Beli Rongsok",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Barang Bekas",
+        "alamat": "RW 7, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.438176,
+        "centroid_lng": 109.213217,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Jual Beli Rongsok (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.213217,
+          -7.438176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-090",
+      "properties": {
+        "feature_id": "FAS-QGIS-090",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Ayu Bouqet & Collection",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 4, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435314,
+        "centroid_lng": 109.200081,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Ayu Bouqet & Collection (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.200081,
+          -7.435314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-091",
+      "properties": {
+        "feature_id": "FAS-QGIS-091",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Deddy Custom & Service Jeroan",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 4, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435726,
+        "centroid_lng": 109.199707,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Deddy Custom & Service Jeroan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199707,
+          -7.435726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-092",
+      "properties": {
+        "feature_id": "FAS-QGIS-092",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Anisa Olshop",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 4, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435939,
+        "centroid_lng": 109.200299,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Anisa Olshop (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.200299,
+          -7.435939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-093",
+      "properties": {
+        "feature_id": "FAS-QGIS-093",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Mahesa Interior Design",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Bangunan",
+        "alamat": "RW 4, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436552,
+        "centroid_lng": 109.199579,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mahesa Interior Design (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199579,
+          -7.436552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-094",
+      "properties": {
+        "feature_id": "FAS-QGIS-094",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Maida Butik",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Pakaian",
+        "alamat": "RW 4, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436738,
+        "centroid_lng": 109.20078,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Maida Butik (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.20078,
+          -7.436738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-095",
+      "properties": {
+        "feature_id": "FAS-QGIS-095",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "An-Har Collection",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 4, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436973,
+        "centroid_lng": 109.20065,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "An-Har Collection (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.20065,
+          -7.436973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-096",
+      "properties": {
+        "feature_id": "FAS-QGIS-096",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Retro.SPLY",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Pakaian",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.433725,
+        "centroid_lng": 109.2019,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Retro.SPLY (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.2019,
+          -7.433725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-097",
+      "properties": {
+        "feature_id": "FAS-QGIS-097",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Z Laundry Kemilau Muslimat",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "RW 1, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431773,
+        "centroid_lng": 109.199461,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Z Laundry Kemilau Muslimat (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199461,
+          -7.431773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-098",
+      "properties": {
+        "feature_id": "FAS-QGIS-098",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Service Springbed",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "RW 1, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431034,
+        "centroid_lng": 109.198125,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Service Springbed (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.198125,
+          -7.431034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-099",
+      "properties": {
+        "feature_id": "FAS-QGIS-099",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "House of Azzahra",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Pakaian",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435297,
+        "centroid_lng": 109.203645,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "House of Azzahra (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203645,
+          -7.435297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-100",
+      "properties": {
+        "feature_id": "FAS-QGIS-100",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Agus Hamster Karanglewas",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Pakan Hewan",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.4339,
+        "centroid_lng": 109.204954,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Agus Hamster Karanglewas (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204954,
+          -7.4339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-101",
+      "properties": {
+        "feature_id": "FAS-QGIS-101",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "RR Motor",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "RW 3, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436172,
+        "centroid_lng": 109.203622,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "RR Motor (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203622,
+          -7.436172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-102",
+      "properties": {
+        "feature_id": "FAS-QGIS-102",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Asep Motor",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "RW 3, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.438311,
+        "centroid_lng": 109.203974,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Asep Motor (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203974,
+          -7.438311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-103",
+      "properties": {
+        "feature_id": "FAS-QGIS-103",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Cantelan Onderdil Motor",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436399,
+        "centroid_lng": 109.212443,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Cantelan Onderdil Motor (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212443,
+          -7.436399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-104",
+      "properties": {
+        "feature_id": "FAS-QGIS-104",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Toko Saiful",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Belanja",
+        "alamat": "RW 3, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435906,
+        "centroid_lng": 109.204472,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Toko Saiful (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204472,
+          -7.435906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-105",
+      "properties": {
+        "feature_id": "FAS-QGIS-105",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "SRC Sarif 2",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Belanja",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431349,
+        "centroid_lng": 109.202628,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "SRC Sarif 2 (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.202628,
+          -7.431349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-106",
+      "properties": {
+        "feature_id": "FAS-QGIS-106",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Toko Endah",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436591,
+        "centroid_lng": 109.212668,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Toko Endah (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212668,
+          -7.436591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-107",
+      "properties": {
+        "feature_id": "FAS-QGIS-107",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Toko Kayu dan Material Ar",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Bangunan",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436654,
+        "centroid_lng": 109.212794,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Toko Kayu dan Material Ar (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212794,
+          -7.436654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-108",
+      "properties": {
+        "feature_id": "FAS-QGIS-108",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Pandawa Lima",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436714,
+        "centroid_lng": 109.212955,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Pandawa Lima (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212955,
+          -7.436714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-109",
+      "properties": {
+        "feature_id": "FAS-QGIS-109",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Toko Abil",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Belanja",
+        "alamat": "RW 6, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436734,
+        "centroid_lng": 109.213053,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Toko Abil (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.213053,
+          -7.436734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-110",
+      "properties": {
+        "feature_id": "FAS-QGIS-110",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Nata Baja Ringan",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Bangunan",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.440555,
+        "centroid_lng": 109.211751,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Nata Baja Ringan (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211751,
+          -7.440555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-111",
+      "properties": {
+        "feature_id": "FAS-QGIS-111",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Ella Laundry",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.442472,
+        "centroid_lng": 109.212908,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Ella Laundry (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212908,
+          -7.442472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-112",
+      "properties": {
+        "feature_id": "FAS-QGIS-112",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Freeze Cell",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Konter Pulsa",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.444366,
+        "centroid_lng": 109.211353,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Freeze Cell (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211353,
+          -7.444366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-113",
+      "properties": {
+        "feature_id": "FAS-QGIS-113",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "TB. Wana Arta Jaya Karanglewas",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Bangunan",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431834,
+        "centroid_lng": 109.203068,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "TB. Wana Arta Jaya Karanglewas (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203068,
+          -7.431834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-114",
+      "properties": {
+        "feature_id": "FAS-QGIS-114",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Eka Snack",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Belanja",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431412,
+        "centroid_lng": 109.202627,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Eka Snack (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.202627,
+          -7.431412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-115",
+      "properties": {
+        "feature_id": "FAS-QGIS-115",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Berkah Eko Jaya",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431388,
+        "centroid_lng": 109.20283,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Berkah Eko Jaya (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.20283,
+          -7.431388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-116",
+      "properties": {
+        "feature_id": "FAS-QGIS-116",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "UD Semi Jaya Baru",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Bangunan",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.433139,
+        "centroid_lng": 109.203787,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "UD Semi Jaya Baru (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203787,
+          -7.433139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-117",
+      "properties": {
+        "feature_id": "FAS-QGIS-117",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Viperium Store",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Toko Pakaian",
+        "alamat": "RW 2, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435583,
+        "centroid_lng": 109.204932,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Viperium Store (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.204932,
+          -7.435583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-118",
+      "properties": {
+        "feature_id": "FAS-QGIS-118",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Kurama Cell",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Konter Pulsa",
+        "alamat": "RW 5, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436049,
+        "centroid_lng": 109.206255,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Kurama Cell (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.206255,
+          -7.436049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-119",
+      "properties": {
+        "feature_id": "FAS-QGIS-119",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Potong Rambut Kholil Mawon",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.443764,
+        "centroid_lng": 109.211182,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Potong Rambut Kholil Mawon (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.211182,
+          -7.443764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-120",
+      "properties": {
+        "feature_id": "FAS-QGIS-120",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Tambal Ban Jomblang",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.441982,
+        "centroid_lng": 109.212897,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Tambal Ban Jomblang (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212897,
+          -7.441982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-121",
+      "properties": {
+        "feature_id": "FAS-QGIS-121",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Hanan Panel Listrik",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.442227,
+        "centroid_lng": 109.21246,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Hanan Panel Listrik (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.21246,
+          -7.442227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-122",
+      "properties": {
+        "feature_id": "FAS-QGIS-122",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Terapi Wicara Daena",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "RW 8, Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.440101,
+        "centroid_lng": 109.212011,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Terapi Wicara Daena (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.212011,
+          -7.440101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-123",
+      "properties": {
+        "feature_id": "FAS-QGIS-123",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Cucian Motor Epicentrum",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435964,
+        "centroid_lng": 109.207117,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Cucian Motor Epicentrum (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.207117,
+          -7.435964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-124",
+      "properties": {
+        "feature_id": "FAS-QGIS-124",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Tiyo Dangduters",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Hiburan",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436844,
+        "centroid_lng": 109.207221,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Tiyo Dangduters (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.207221,
+          -7.436844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-125",
+      "properties": {
+        "feature_id": "FAS-QGIS-125",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "BAGUS HOMECARE",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.438939,
+        "centroid_lng": 109.205749,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "BAGUS HOMECARE (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.205749,
+          -7.438939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-126",
+      "properties": {
+        "feature_id": "FAS-QGIS-126",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Rona Fresh Isi Ulang Galon",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.439217,
+        "centroid_lng": 109.205895,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Rona Fresh Isi Ulang Galon (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.205895,
+          -7.439217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-127",
+      "properties": {
+        "feature_id": "FAS-QGIS-127",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Mulyo Joyo Bengkel Sepeda",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Bengkel Sepeda",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436306,
+        "centroid_lng": 109.210016,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mulyo Joyo Bengkel Sepeda (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.210016,
+          -7.436306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-128",
+      "properties": {
+        "feature_id": "FAS-QGIS-128",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "EL GARAGE MOTOR",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Bengkel Motor",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.436739,
+        "centroid_lng": 109.210094,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "EL GARAGE MOTOR (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.210094,
+          -7.436739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-129",
+      "properties": {
+        "feature_id": "FAS-QGIS-129",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "DTN TOWING PURWOKERTO",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.431069,
+        "centroid_lng": 109.20415,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "DTN TOWING PURWOKERTO (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.20415,
+          -7.431069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-130",
+      "properties": {
+        "feature_id": "FAS-QGIS-130",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Vinza Cell",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Konter Pulsa",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435452,
+        "centroid_lng": 109.210864,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Vinza Cell (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.210864,
+          -7.435452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-131",
+      "properties": {
+        "feature_id": "FAS-QGIS-131",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Spiritual",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Spiritual",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435064,
+        "centroid_lng": 109.20475,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Spiritual (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.20475,
+          -7.435064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-132",
+      "properties": {
+        "feature_id": "FAS-QGIS-132",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "KITCHENSET PURWOKERTO CC",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Kitchen Set",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.438173,
+        "centroid_lng": 109.210777,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "KITCHENSET PURWOKERTO CC (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.210777,
+          -7.438173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-133",
+      "properties": {
+        "feature_id": "FAS-QGIS-133",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Bengkel Mobil RAFIF",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Bengkel Mobil",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.435968,
+        "centroid_lng": 109.209531,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Bengkel Mobil RAFIF (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.209531,
+          -7.435968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-QGIS-134",
+      "properties": {
+        "feature_id": "FAS-QGIS-134",
+        "layer_id": "fasilitas-perdagangan-niaga",
+        "nama": "Mitra agro buah logawa",
+        "category": "Perdagangan & Niaga",
+        "subcategory": "Jasa",
+        "alamat": "Desa Pangebatan, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Pangebatan",
+        "kode_kd": "33.02.18.2002",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Verified Data",
+        "deskripsi": "Titik usaha perdagangan, toko, dan jasa warga hasil digitasi QGIS di Desa Pangebatan.",
+        "jam_operasional": "Sesuai Jam Operasional",
+        "kapasitas": "Terverifikasi Digitasi QGIS",
+        "centroid_lat": -7.437609,
+        "centroid_lng": 109.201569,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Mitra agro buah logawa (Pangebatan, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.201569,
+          -7.437609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-135",
+      "properties": {
+        "feature_id": "FAS-SMP-135",
+        "layer_id": "fasilitas-kesehatan",
+        "nama": "Poskesdes & Bidan Desa Kediri (Sampel)",
+        "category": "Kesehatan",
+        "subcategory": "Puskesmas",
+        "alamat": "Komplek Jl. Raya Kediri No. 06, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Kediri",
+        "kode_kd": "33.02.18.2001",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Unit layanan kesehatan dasar warga Desa Kediri (titik sampel sebelum digitasi QGIS).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.450644,
+        "centroid_lng": 109.196835,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Poskesdes & Bidan Desa Kediri (Sampel) (Kediri, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.196835,
+          -7.450644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-136",
+      "properties": {
+        "feature_id": "FAS-SMP-136",
+        "layer_id": "fasilitas-kesehatan",
+        "nama": "Posyandu Dusun Karangblimbing (Sampel)",
+        "category": "Kesehatan",
+        "subcategory": "Klinik",
+        "alamat": "Dusun Karangblimbing RT 2 RW 3, Desa Kediri",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Kediri",
+        "kode_kd": "33.02.18.2001",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Pos pelayanan terpadu Dusun Karangblimbing (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.449544,
+        "centroid_lng": 109.194135,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Posyandu Dusun Karangblimbing (Sampel) (Kediri, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.194135,
+          -7.449544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-137",
+      "properties": {
+        "feature_id": "FAS-SMP-137",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "SD Negeri 1 Kediri (Sampel)",
+        "category": "Pendidikan",
+        "subcategory": "SD",
+        "alamat": "Desa Kediri, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Kediri",
+        "kode_kd": "33.02.18.2001",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Sekolah dasar negeri terdaftar pada portal Desa Kediri (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.449144,
+        "centroid_lng": 109.196335,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "SD Negeri 1 Kediri (Sampel) (Kediri, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.196335,
+          -7.449144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-138",
+      "properties": {
+        "feature_id": "FAS-SMP-138",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "SD Negeri 2 Kediri (Sampel)",
+        "category": "Pendidikan",
+        "subcategory": "SD",
+        "alamat": "Desa Kediri, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Kediri",
+        "kode_kd": "33.02.18.2001",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Sekolah dasar negeri Desa Kediri (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.449844,
+        "centroid_lng": 109.197321,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "SD Negeri 2 Kediri (Sampel) (Kediri, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.197321,
+          -7.449844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-139",
+      "properties": {
+        "feature_id": "FAS-SMP-139",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "SD Negeri Danasri & TK Pertiwi (Sampel)",
+        "category": "Pendidikan",
+        "subcategory": "SD",
+        "alamat": "Dusun Danasri, Desa Kediri",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Kediri",
+        "kode_kd": "33.02.18.2001",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Unit pendidikan Dusun Danasri (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.449258,
+        "centroid_lng": 109.195135,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "SD Negeri Danasri & TK Pertiwi (Sampel) (Kediri, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.195135,
+          -7.449258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-140",
+      "properties": {
+        "feature_id": "FAS-SMP-140",
+        "layer_id": "fasilitas-pemerintahan",
+        "nama": "Balai Desa Kediri (Sampel)",
+        "category": "Pemerintahan",
+        "subcategory": "Kantor Desa/Kelurahan",
+        "alamat": "Jl. Raya Kediri No. 06, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Kediri",
+        "kode_kd": "33.02.18.2001",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Kantor Pemerintah Desa Kediri (Kades: Kusto, Sekdes: Edi Hastomo, S.E.). Titik sampel.",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.450644,
+        "centroid_lng": 109.198235,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Balai Desa Kediri (Sampel) (Kediri, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.198235,
+          -7.450644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-141",
+      "properties": {
+        "feature_id": "FAS-SMP-141",
+        "layer_id": "fasilitas-transportasi",
+        "nama": "Halte Angkutan Desa Kediri (Sampel)",
+        "category": "Transportasi",
+        "subcategory": "Halte Bus",
+        "alamat": "Jl. Raya Kediri, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Kediri",
+        "kode_kd": "33.02.18.2001",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Titik angkutan perdesaan Desa Kediri (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.448652,
+        "centroid_lng": 109.197085,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Halte Angkutan Desa Kediri (Sampel) (Kediri, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.197085,
+          -7.448652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-142",
+      "properties": {
+        "feature_id": "FAS-SMP-142",
+        "layer_id": "fasilitas-ruang-publik",
+        "nama": "Lapangan Desa Kediri (Sampel)",
+        "category": "Ruang Publik",
+        "subcategory": "Lapangan Olahraga",
+        "alamat": "Desa Kediri, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Kediri",
+        "kode_kd": "33.02.18.2001",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Lapangan olahraga Desa Kediri (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.448344,
+        "centroid_lng": 109.195935,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Lapangan Desa Kediri (Sampel) (Kediri, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.195935,
+          -7.448344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-143",
+      "properties": {
+        "feature_id": "FAS-SMP-143",
+        "layer_id": "fasilitas-darurat",
+        "nama": "Posko Satlinmas Desa Kediri (Sampel)",
+        "category": "Darurat",
+        "subcategory": "Posko Bencana",
+        "alamat": "Komplek Balai Desa Kediri",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Kediri",
+        "kode_kd": "33.02.18.2001",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Posko kesiapsiagaan Satlinmas Desa Kediri (titik sampel).",
+        "jam_operasional": "24 Jam",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.450644,
+        "centroid_lng": 109.193635,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Posko Satlinmas Desa Kediri (Sampel) (Kediri, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.193635,
+          -7.450644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-144",
+      "properties": {
+        "feature_id": "FAS-SMP-144",
+        "layer_id": "fasilitas-kesehatan",
+        "nama": "Posyandu & Layanan Kesehatan Tamansari (Sampel)",
+        "category": "Kesehatan",
+        "subcategory": "Puskesmas",
+        "alamat": "Desa Tamansari, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Tamansari",
+        "kode_kd": "33.02.18.2003",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Pelayanan kesehatan dasar warga Dusun I–III Tamansari (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.437947,
+        "centroid_lng": 109.188442,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Posyandu & Layanan Kesehatan Tamansari (Sampel) (Tamansari, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.188442,
+          -7.437947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-145",
+      "properties": {
+        "feature_id": "FAS-SMP-145",
+        "layer_id": "fasilitas-kesehatan",
+        "nama": "Klinik Pratama Wilayah Tamansari (Sampel)",
+        "category": "Kesehatan",
+        "subcategory": "Klinik",
+        "alamat": "Desa Tamansari, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Tamansari",
+        "kode_kd": "33.02.18.2003",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Fasilitas pemeriksaan kesehatan umum Tamansari (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.440047,
+        "centroid_lng": 109.185742,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Klinik Pratama Wilayah Tamansari (Sampel) (Tamansari, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.185742,
+          -7.440047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-146",
+      "properties": {
+        "feature_id": "FAS-SMP-146",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "PAUD / TK & SD Tamansari (Sampel)",
+        "category": "Pendidikan",
+        "subcategory": "SD",
+        "alamat": "Desa Tamansari, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Tamansari",
+        "kode_kd": "33.02.18.2003",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Fasilitas pendidikan dasar Tamansari (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.436747,
+        "centroid_lng": 109.186242,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "PAUD / TK & SD Tamansari (Sampel) (Tamansari, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.186242,
+          -7.436747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-147",
+      "properties": {
+        "feature_id": "FAS-SMP-147",
+        "layer_id": "fasilitas-pemerintahan",
+        "nama": "Balai Desa Tamansari (Sampel)",
+        "category": "Pemerintahan",
+        "subcategory": "Kantor Desa/Kelurahan",
+        "alamat": "Desa Tamansari, Kec. Karanglewas 53161",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Tamansari",
+        "kode_kd": "33.02.18.2003",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Kantor pelayanan administrasi warga Desa Tamansari (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.438647,
+        "centroid_lng": 109.187642,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Balai Desa Tamansari (Sampel) (Tamansari, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.187642,
+          -7.438647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-148",
+      "properties": {
+        "feature_id": "FAS-SMP-148",
+        "layer_id": "fasilitas-transportasi",
+        "nama": "Simpul Transportasi Tamansari (Sampel)",
+        "category": "Transportasi",
+        "subcategory": "Terminal Bus",
+        "alamat": "Jalur Utama Desa Tamansari",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Tamansari",
+        "kode_kd": "33.02.18.2003",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Titik perlintasan angkutan umum Tamansari (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.437447,
+        "centroid_lng": 109.189742,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Simpul Transportasi Tamansari (Sampel) (Tamansari, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.189742,
+          -7.437447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-149",
+      "properties": {
+        "feature_id": "FAS-SMP-149",
+        "layer_id": "fasilitas-ruang-publik",
+        "nama": "Sentra UMKM Olahan Mocaf Tamansari (Sampel)",
+        "category": "Ruang Publik",
+        "subcategory": "Ruang Komunitas",
+        "alamat": "Desa Tamansari, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Tamansari",
+        "kode_kd": "33.02.18.2003",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Sentra UMKM olahan mocaf STIBAW & KRIBAW (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.440847,
+        "centroid_lng": 109.188142,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Sentra UMKM Olahan Mocaf Tamansari (Sampel) (Tamansari, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.188142,
+          -7.440847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-150",
+      "properties": {
+        "feature_id": "FAS-SMP-150",
+        "layer_id": "fasilitas-darurat",
+        "nama": "Posko Tanggap Darurat Suntela Tamansari (Sampel)",
+        "category": "Darurat",
+        "subcategory": "Pusat Tanggap Darurat",
+        "alamat": "Desa Tamansari, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Tamansari",
+        "kode_kd": "33.02.18.2003",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Posko perlindungan sosial Suntela Protect (titik sampel).",
+        "jam_operasional": "24 Jam",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.438147,
+        "centroid_lng": 109.185142,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Posko Tanggap Darurat Suntela Tamansari (Sampel) (Tamansari, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.185142,
+          -7.438147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-151",
+      "properties": {
+        "feature_id": "FAS-SMP-151",
+        "layer_id": "fasilitas-kesehatan",
+        "nama": "Posyandu & Layanan Kesehatan Kidul (Sampel)",
+        "category": "Kesehatan",
+        "subcategory": "Puskesmas",
+        "alamat": "Desa Karanglewas Kidul, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Karanglewas Kidul",
+        "kode_kd": "33.02.18.2004",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Layanan kesehatan primer warga Karanglewas Kidul (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.428357,
+        "centroid_lng": 109.202048,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Posyandu & Layanan Kesehatan Kidul (Sampel) (Karanglewas Kidul, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.202048,
+          -7.428357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-152",
+      "properties": {
+        "feature_id": "FAS-SMP-152",
+        "layer_id": "fasilitas-pendidikan",
+        "nama": "Sekolah Dasar Wilayah Karanglewas Kidul (Sampel)",
+        "category": "Pendidikan",
+        "subcategory": "SD",
+        "alamat": "Desa Karanglewas Kidul, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Karanglewas Kidul",
+        "kode_kd": "33.02.18.2004",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Lembaga pendidikan dasar Karanglewas Kidul (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.426857,
+        "centroid_lng": 109.199648,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Sekolah Dasar Wilayah Karanglewas Kidul (Sampel) (Karanglewas Kidul, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199648,
+          -7.426857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-153",
+      "properties": {
+        "feature_id": "FAS-SMP-153",
+        "layer_id": "fasilitas-pemerintahan",
+        "nama": "Balai Desa Karanglewas Kidul (Sampel)",
+        "category": "Pemerintahan",
+        "subcategory": "Kantor Desa/Kelurahan",
+        "alamat": "Desa Karanglewas Kidul, Kec. Karanglewas 53161",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Karanglewas Kidul",
+        "kode_kd": "33.02.18.2004",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Kantor Pemerintah Desa Karanglewas Kidul (Sekdes: Slamet Mubarok). Titik sampel.",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.427457,
+        "centroid_lng": 109.201148,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Balai Desa Karanglewas Kidul (Sampel) (Karanglewas Kidul, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.201148,
+          -7.427457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-154",
+      "properties": {
+        "feature_id": "FAS-SMP-154",
+        "layer_id": "fasilitas-transportasi",
+        "nama": "Simpul Transportasi Karanglewas Kidul (Sampel)",
+        "category": "Transportasi",
+        "subcategory": "Simpul Transportasi",
+        "alamat": "Koridor Timur Karanglewas Kidul",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Karanglewas Kidul",
+        "kode_kd": "33.02.18.2004",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Titik mobilitas warga menuju Purwokerto Barat (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.426657,
+        "centroid_lng": 109.202948,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Simpul Transportasi Karanglewas Kidul (Sampel) (Karanglewas Kidul, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.202948,
+          -7.426657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-155",
+      "properties": {
+        "feature_id": "FAS-SMP-155",
+        "layer_id": "fasilitas-ruang-publik",
+        "nama": "Lapangan & Ruang Warga Karanglewas Kidul (Sampel)",
+        "category": "Ruang Publik",
+        "subcategory": "Lapangan Olahraga",
+        "alamat": "Desa Karanglewas Kidul, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Karanglewas Kidul",
+        "kode_kd": "33.02.18.2004",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Ruang terbuka warga Karanglewas Kidul (titik sampel).",
+        "jam_operasional": "08.00 - 15.30 WIB",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.428857,
+        "centroid_lng": 109.199948,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Lapangan & Ruang Warga Karanglewas Kidul (Sampel) (Karanglewas Kidul, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.199948,
+          -7.428857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FAS-SMP-156",
+      "properties": {
+        "feature_id": "FAS-SMP-156",
+        "layer_id": "fasilitas-darurat",
+        "nama": "Posko Keamanan & Tanggap Darurat Kidul (Sampel)",
+        "category": "Darurat",
+        "subcategory": "Posko Bencana",
+        "alamat": "Desa Karanglewas Kidul, Kec. Karanglewas",
+        "provinsi": "Jawa Tengah",
+        "kab_kota": "Banyumas",
+        "kecamata": "Karanglewas",
+        "kel_desa": "Karanglewas Kidul",
+        "kode_kd": "33.02.18.2004",
+        "kode_kec": "33.02.18",
+        "status": "Aktif",
+        "data_source": "Sample Data",
+        "deskripsi": "Posko keamanan & tanggap darurat desa (titik sampel).",
+        "jam_operasional": "24 Jam",
+        "kapasitas": "Titik Sampel",
+        "centroid_lat": -7.428557,
+        "centroid_lng": 109.203148,
+        "area_sqm": 0,
+        "area_ha": 0,
+        "perimeter_m": 0,
+        "label": "Posko Keamanan & Tanggap Darurat Kidul (Sampel) (Karanglewas Kidul, Kec. Karanglewas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.203148,
+          -7.428557
+        ]
+      }
+    }
+  ]
+}

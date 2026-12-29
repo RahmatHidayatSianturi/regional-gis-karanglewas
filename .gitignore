@@ -1,0 +1,20 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment & Local Files
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+*.log
+
+# Legacy / Raw QGIS Source Files (Excluded from GitHub & Vercel)
+Kecamatan Baturraden-KEL_DESA/
+Kecamatan Baturraden-KEL_DESA.zip
+qgis2web_2026_12_15-13_10_12_506221/
+QGIS bintang.qgz
+*.jpeg
+*.qgz
